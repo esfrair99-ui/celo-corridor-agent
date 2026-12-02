@@ -1,0 +1,30 @@
+{
+  "name": "celo-corridor-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Autonomous Stablecoin FX & Remittance Payout Agent on Celo (Altana Smart Agentic Wallet + Textile FX v2 RFQ + x402 + ERC-8004 + ERC-8021)",
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "test:fork": "node --experimental-strip-types test/fork-e2e.ts",
+    "typecheck": "tsc --noEmit",
+    "server": "node --experimental-strip-types src/server.ts",
+    "demo": "node --experimental-strip-types src/cli.ts"
+  },
+  "dependencies": {
+    "@altananetwork/sdk": "latest",
+    "@altananetwork/x402-server": "latest",
+    "@celo/attribution-tags": "latest",
+    "@hono/node-server": "^2.1.11",
+    "@x402/core": "latest",
+    "@x402/evm": "latest",
+    "@x402/fetch": "latest",
+    "@x402/hono": "latest",
+    "hono": "^4.0.0",
+    "viem": "^2.58.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
